@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fcf7f7;
+     display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+/* ===== FULL HEIGHT PAGE ===== */
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    /* Image fond */
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("img/herderimg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    /* FLEX LAYOUT */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* MAIN prend tout espace restant */
+main {
+    flex: 1;
+}
+
+
+
+h1 {
+    text-align: center;
+}
+
+
+.footer {
+    background: #222;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer h5 {
+    margin-bottom: 15px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer ul li a {
+    color: #bbb;
+    text-decoration: none;
+}
+
+.footer ul li a:hover {
+    color: white;
+}
+
+.footer hr {
+    background: #444;
+}
+
+ /* formulaire inscription */
+
+.inscription-container{
+    background: rgb(239, 231, 231);
+    width: 380px;
+    padding: 30px;
+    margin: 60px auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.inscription-container h2{
+    text-align:center;
+    margin-bottom:20px
+}
+
+.inscription-container input{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.inscription-container button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background: linear-gradient(135deg, #707178, #6a8cff);
+    color:white;
+    border-radius:6px;
+}
+
+/* /* connexion */
+
+.login-container{
+    background:white;
+    width:350px;
+    padding:30px;
+    margin:60px auto;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
