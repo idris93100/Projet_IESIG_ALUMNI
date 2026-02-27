@@ -1,125 +1,234 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+/* =========================
+   IESIG Alumni - Global CSS
+   ========================= */
+
+:root{
+  --primary: #0d6efd;      /* Bootstrap primary */
+  --dark: #111827;         /* Dark */
+  --light: #f5f7fb;        /* Background */
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(0,0,0,.08);
 }
 
+*{ box-sizing: border-box; }
 
-body {
-    font-family: 'Poppins', sans-serif;
-    background-color: #fcf7f7;
-     display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
-/* ===== FULL HEIGHT PAGE ===== */
-html, body {
-    height: 100%;
+html, body{
+  height: 100%;
 }
 
-body {
-    font-family: 'Poppins', sans-serif;
-
-    /* Image fond */
-    background-image:
-    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
-    url("img/herderimg.jpeg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-
-    /* FLEX LAYOUT */
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+body{
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
 }
 
-/* MAIN prend tout espace restant */
-main {
-    flex: 1;
+/* =========================
+   Links
+   ========================= */
+a{
+  transition: .2s ease;
+}
+a:hover{
+  opacity: .9;
 }
 
-
-
-h1 {
-    text-align: center;
+/* =========================
+   Navbar
+   ========================= */
+.navbar{
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
 }
 
-
-.footer {
-    background: #222;
-    color: white;
-    padding: 40px 0;
+.navbar .navbar-brand{
+  letter-spacing: .3px;
 }
 
-.footer h5 {
-    margin-bottom: 15px;
+.navbar .nav-link{
+  font-weight: 500;
 }
 
-.footer ul {
-    list-style: none;
-    padding: 0;
+.navbar .nav-link.active,
+.navbar .nav-link:hover{
+  color: #fff !important;
 }
 
-.footer ul li {
-    margin-bottom: 8px;
+/* =========================
+   Containers
+   ========================= */
+.container{
+  max-width: 1100px;
 }
 
-.footer ul li a {
-    color: #bbb;
-    text-decoration: none;
+/* =========================
+   HERO (si tu utilises la section hero)
+   ========================= */
+.hero{
+  min-height: 52vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(120deg, rgba(0,0,0,.70), rgba(0,0,0,.35)),
+    url("assets/images/hero.jpg") center/cover no-repeat;
+  position: relative;
 }
 
-.footer ul li a:hover {
-    color: white;
+.hero h1{
+  text-shadow: 0 12px 25px rgba(0,0,0,.35);
 }
 
-.footer hr {
-    background: #444;
+.hero .lead{
+  color: rgba(255,255,255,.92);
+  max-width: 55ch;
 }
 
- /* formulaire inscription */
-
-.inscription-container{
-    background: rgb(239, 231, 231);
-    width: 380px;
-    padding: 30px;
-    margin: 60px auto;
-    border-radius: 10px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+/* =========================
+   Sections & Titles
+   ========================= */
+.section-title{
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.section-subtitle{
+  color: var(--muted);
 }
 
-.inscription-container h2{
-    text-align:center;
-    margin-bottom:20px
+/* =========================
+   Cards (global)
+   ========================= */
+.card{
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
 }
 
-.inscription-container input{
-    width:100%;
-    padding:10px;
-    margin-bottom:15px;
-    border-radius:6px;
-    border:1px solid #ccc;
+.card .card-title{
+  font-weight: 750;
 }
 
-.inscription-container button{
-    width:100%;
-    padding:12px;
-    border:none;
-    background: linear-gradient(135deg, #707178, #6a8cff);
-    color:white;
-    border-radius:6px;
+.card .card-text{
+  color: var(--muted);
 }
 
-/* /* connexion */
+/* Custom simple card (tu utilises <div class="card"> dans inscription/connexion) */
+.card input,
+.card button{
+  width: 100%;
+}
 
-.login-container{
-    background:white;
-    width:350px;
-    padding:30px;
-    margin:60px auto;
-    border-radius:10px;
-    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+.card input{
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 12px;
+  margin-bottom: 12px;
+  outline: none;
+  transition: .2s;
+  background: #fff;
+}
+
+.card input:focus{
+  border-color: rgba(13,110,253,.5);
+  box-shadow: 0 0 0 4px rgba(13,110,253,.12);
+}
+
+.card button{
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--dark);
+  color: #fff;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.card button:hover{
+  transform: translateY(-1px);
+  background: #000;
+}
+
+/* =========================
+   Buttons
+   ========================= */
+.btn{
+  border-radius: 12px !important;
+  font-weight: 700;
+}
+
+.btn-lg{
+  padding: 12px 18px;
+}
+
+/* =========================
+   Forms (Bootstrap)
+   ========================= */
+.form-control{
+  border-radius: 12px !important;
+  border: 1px solid var(--border) !important;
+  padding: 12px 12px !important;
+}
+
+.form-control:focus{
+  border-color: rgba(13,110,253,.55) !important;
+  box-shadow: 0 0 0 4px rgba(13,110,253,.12) !important;
+}
+
+/* =========================
+   Tables (si tu fais annuaire)
+   ========================= */
+.table{
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.table thead th{
+  background: #111827;
+  color: #fff;
+  border: none;
+}
+.table td, .table th{
+  vertical-align: middle;
+}
+
+/* =========================
+   Alerts / Messages
+   ========================= */
+.text-success, .text-danger{
+  font-weight: 700;
+}
+
+/* =========================
+   Footer
+   ========================= */
+footer{
+  margin-top: 40px;
+}
+
+footer a:hover{
+  text-decoration: underline !important;
+}
+
+/* =========================
+   Small utilities
+   ========================= */
+.shadow-soft{
+  box-shadow: var(--shadow) !important;
+}
+
+.rounded-xl{
+  border-radius: var(--radius) !important;
+}
+
+/* =========================
+   Responsive tweaks
+   ========================= */
+@media (max-width: 576px){
+  .hero{
+    min-height: 45vh;
+  }
+  .hero h1{
+    font-size: 2rem;
+  }
 }
